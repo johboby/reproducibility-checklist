@@ -3,7 +3,7 @@
 > 可复现性核查清单（单文件 Web 原型）：逐项核对一次交付是否满足可复现要求——环境、数据、代码、口径、运行方式与结果比对。
 
 **在线阅读**：[GitHub](https://github.com/johboby/reproducibility-checklist) ｜ [Gitee](https://gitee.com/deepcy/reproducibility-checklist) ｜ [GitCode](https://gitcode.com/a313136031/reproducibility-checklist)
-**详细文档**：[docs/index.md](docs/index.md) ｜ [Wiki](https://github.com/johboby/reproducibility-checklist/wiki)
+**详细文档**：[docs/index.md](docs/index.md)
 
 ## 项目简介
 
