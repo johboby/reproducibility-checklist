@@ -5,6 +5,8 @@
 **在线阅读**：[GitHub](https://github.com/johboby/reproducibility-checklist) ｜ [Gitee](https://gitee.com/deepcy/reproducibility-checklist) ｜ [GitCode](https://gitcode.com/a313136031/reproducibility-checklist)
 **详细文档**：[docs/index.md](docs/index.md)
 
+![GitHub](https://img.shields.io/badge/GitHub-johboby-181717?logo=github) ![Gitee](https://img.shields.io/badge/Gitee-deepcy-C71D23?logo=gitee) ![GitCode](https://img.shields.io/badge/GitCode-a313136031-0096FF) ![License](https://img.shields.io/badge/License-MIT-green)
+
 ## 项目简介
 
 可复现性核查清单（单文件 Web 原型）：逐项核对一次交付是否满足可复现要求——环境、数据、代码、口径、运行方式与结果比对。
